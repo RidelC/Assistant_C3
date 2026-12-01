@@ -230,7 +230,7 @@ Il a deux entrées :
 - **La cartographie** : les 12 blocs sous forme de tableau, pour explorer et voir la progression d'un niveau à l'autre.
 - **Le parcours guidé** : il part d'une pratique d'élève et conduit à une compétence en quatre étapes.
 
-Liens : [À COMPLÉTER : adresse de l'outil Compétences].
+Liens : [Les Compétences UNESCO](https://ridelc.github.io/UNESCO_competences_apprenants/).
 
 1. [Le parcours guidé](Le parcours guidé)
 2. [Ce que produit l'outil Compétences](Ce que produit l'outil Compétences)
@@ -763,7 +763,7 @@ La **fiche enseignant** rassemble en un document le résultat des trois outils. 
 
 **Ce que la fiche ne contient pas** : ni noms ni notes d'élèves, ni le tableur de notes (il se régénère dans Levier en rechargeant la configuration).
 
-Liens : [À COMPLÉTER : adresse de la fiche].
+Liens : [Fiche enseignant](https://ridelc.github.io/Fiche_enseignant/).
 
 1. [Fiche enseignant : les six onglets](Fiche enseignant : les six onglets)
 2. [Fiche enseignant : imprimer et exporter](Fiche enseignant : imprimer et exporter)
