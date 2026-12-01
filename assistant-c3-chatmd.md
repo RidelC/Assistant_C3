@@ -532,7 +532,7 @@ Problèmes fréquents dans Atelier 2 :
 
 **Limite connue** : le levier est **global** : un seul contrôle module l'ensemble de la voie 2. Atelier 2 peut prévoir plusieurs contrôles ; avec Levier, vous choisissez **un** contrôle (ou une note de contrôle combinée) qui pèsera sur la voie 2.
 
-Liens : [À COMPLÉTER : adresse de Levier].
+Liens : [Certification](https://ridelc.github.io/Certification_par_levier/).
 
 1. [Levier : les trois onglets](Levier : les trois onglets)
 2. [Levier : les quatre modes](Levier : les quatre modes)
