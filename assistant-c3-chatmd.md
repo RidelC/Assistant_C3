@@ -316,7 +316,7 @@ C'est un seul fichier HTML. L'état complet se conserve dans un fichier `.json`.
 
 Les six étapes sont des onglets : ordre conseillé, navigation libre.
 
-Liens : [À COMPLÉTER : adresse d'Atelier 2].
+Liens : [[Construire la séquence]](https://ridelc.github.io/2LaneApproach/)
 
 1. [Atelier 2 : étape 1 Activité de voie 2](Atelier 2 : étape 1 Activité de voie 2)
 2. [Atelier 2 : étape 2 Acquis visés](Atelier 2 : étape 2 Acquis visés)
